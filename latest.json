@@ -1,0 +1,11 @@
+{
+  "versionCode": 21901,
+  "versionName": "2.19.1",
+  "apk": "https://raw.githubusercontent.com/matisseduffield/dailies-releases/main/Dailies-v2.19.1.apk",
+  "size": 937786,
+  "sha256": "b9c2b665ee27c6d6f5faea1f92e625e6358fe1818614a57acd8b705c2bcf36f8",
+  "publishedAt": "2026-12-02T12:02:14Z",
+  "notes": [
+    "Groups: after too many tries, the message now says how long to wait"
+  ]
+}
